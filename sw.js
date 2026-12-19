@@ -1,7 +1,7 @@
 // SmartLearn offline cache (service worker). Generated into dist/sw.js at build time with a fresh VERSION.
 // The whole app is one HTML file, so caching it (plus the manifest and icons) makes the app work offline,
 // including when added to an iPad home screen.
-const VERSION = '54b0bdcdd700';
+const VERSION = 'cab4de7b9922';
 const CACHE = `smartlearn-${VERSION}`;
 const FILES = [
   './',
